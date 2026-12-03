@@ -1,0 +1,40 @@
+{
+  "bindings": {
+    "move": {
+      "action": "move_cursor",
+      "params": {}
+    },
+    "left_click": {
+      "action": "left_click",
+      "params": {}
+    },
+    "right_click": {
+      "action": "right_click",
+      "params": {}
+    },
+    "double_click": {
+      "action": "double_click",
+      "params": {}
+    },
+    "screenshot": {
+      "action": "screenshot",
+      "params": {}
+    },
+    "scroll": {
+      "action": "scroll",
+      "params": {}
+    },
+    "drag_start": {
+      "action": "drag_start",
+      "params": {}
+    },
+    "drag_move": {
+      "action": "drag_move",
+      "params": {}
+    },
+    "drag_end": {
+      "action": "drag_end",
+      "params": {}
+    }
+  }
+}

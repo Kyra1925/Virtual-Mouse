@@ -1,0 +1,56 @@
+{
+  "camera": {
+    "device_index": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "flip_horizontal": true
+  },
+  "tracking": {
+    "static_image_mode": false,
+    "model_complexity": 1,
+    "min_detection_confidence": 0.7,
+    "min_tracking_confidence": 0.7,
+    "max_num_hands": 1
+  },
+  "gesture": {
+    "angle_bent_threshold": 65.0,
+    "angle_extended_threshold": 115.0,
+    "thumb_index_pinch_ratio": 0.35,
+    "thumb_index_release_ratio": 0.45,
+    "thumb_lock_enabled": true,
+    "thumb_lock_enter_ratio": 0.95,
+    "thumb_lock_exit_ratio": 1.12,
+    "thumb_lock_debounce_frames": 3,
+    "thumb_lock_sensitivity": 1.0,
+    "debounce_frames": 3,
+    "scroll_debounce_frames": 2,
+    "scroll_exit_frames": 2,
+    "drag_enabled": true,
+    "drag_hold_duration_s": 0.45,
+    "scroll_deadzone": 0.004,
+    "scroll_speed": 45.0,
+    "scroll_sensitivity": 1.0,
+    "scroll_smoothing": 0.65,
+    "scroll_horizontal_enabled": true,
+    "debug_mode": false,
+    "show_landmarks": true,
+    "cooldowns": {
+      "left_click": 0.35,
+      "right_click": 0.45,
+      "double_click": 0.6,
+      "screenshot": 1.5
+    },
+    "screenshot_dir": "screenshots"
+  },
+  "mouse": {
+    "sensitivity": 1.0,
+    "frame_margin": 0.12,
+    "screen_edge_padding_px": 1,
+    "jitter_deadzone_px": 2.0,
+    "smoothing_min_cutoff": 0.9,
+    "smoothing_beta": 0.04,
+    "smoothing_d_cutoff": 1.0
+  },
+  "mappings_file": null
+}

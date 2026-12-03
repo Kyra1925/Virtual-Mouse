@@ -1,0 +1,8 @@
+{
+  "typical_speed": 0.35,
+  "typical_range": 0.4,
+  "natural_stop_speed": 0.05,
+  "baseline_jitter": 0.12,
+  "avg_transition_ms": 120.0,
+  "samples_seen": 0
+}

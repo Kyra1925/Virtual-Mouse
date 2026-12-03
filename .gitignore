@@ -1,0 +1,48 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Caches & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+*.egg
+
+# Test & Tool Caches
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller Build Artifacts
+build/
+dist/
+*.manifest
+
+# Runtime Screenshots & Temporary Files
+screenshots/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets & Local Configuration
+.env
+.env.*
+*.pem
+*.key
+config.local.json
+mappings.local.json
+
+# IDE & Editor Settings
+.vscode/
+.idea/
